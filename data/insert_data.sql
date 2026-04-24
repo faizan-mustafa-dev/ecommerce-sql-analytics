@@ -1,0 +1,92 @@
+INSERT INTO categories (category_name) VALUES
+('Electronics'),
+('Clothing'),
+('Home & Kitchen'),
+('Books'),
+('Sports'),
+('Beauty'),
+('Toys & Games'),
+('Automotive');
+
+INSERT INTO customers (name, email, city) VALUES
+('Ali Khan', 'ali@gmail.com', 'Lahore'),
+('Sara Ahmed', 'sara@gmail.com', 'Karachi'),
+('Usman Tariq', 'usman@gmail.com', 'Islamabad'),
+('Ayesha Malik', 'ayesha@gmail.com', 'Lahore'),
+('Hassan Raza', 'hassan@gmail.com', 'Faisalabad'),
+('Fatima Noor', 'fatima@gmail.com', 'Multan'),
+('Bilal Sheikh', 'bilal@gmail.com', 'Karachi'),
+('Zain Ali', 'zain@gmail.com', 'Rawalpindi'),
+('Hina Khan', 'hina@gmail.com', 'Lahore'),
+('Omar Farooq', 'omar@gmail.com', 'Islamabad'),
+('Mariam Sheikh', 'mariam@gmail.com', 'Sialkot'),
+('Danish Iqbal', 'danish@gmail.com', 'Peshawar'),
+('Noor Fatima', 'noor@gmail.com', 'Quetta');
+
+INSERT INTO products (product_name, category_id, price, stock) VALUES
+('iPhone 13', 1, 180000, 10),
+('Samsung TV', 1, 120000, 5),
+('Dell Laptop', 1, 150000, 8),
+('Bluetooth Speaker', 1, 4500, 25),
+('HP Printer', 1, 25000, 12),
+('T-Shirt', 2, 2000, 50),
+('Jeans', 2, 4000, 30),
+('Hoodie', 2, 4500, 20),
+('Sneakers', 2, 7000, 22),
+('Mixer Grinder', 3, 7000, 15),
+('Cookware Set', 3, 12000, 10),
+('Electric Kettle', 3, 3500, 30),
+('Air Fryer', 3, 18000, 10),
+('Novel Book', 4, 800, 40),
+('Notebook', 4, 300, 100),
+('Science Book', 4, 1200, 35),
+('Football', 5, 2500, 20),
+('Dumbbells', 5, 6000, 15),
+('Cricket Bat', 5, 5500, 14),
+('Face Wash', 6, 500, 60),
+('Perfume', 6, 3500, 25),
+('Shampoo', 6, 800, 40);
+
+INSERT INTO orders (customer_id, order_date, status) VALUES
+(1, '2024-01-10', 'Completed'),
+(2, '2024-01-12', 'Completed'),
+(3, '2024-01-15', 'Pending'),
+(4, '2024-02-01', 'Completed'),
+(5, '2024-02-05', 'Cancelled'),
+(6, '2024-02-10', 'Completed'),
+(7, '2024-02-12', 'Completed'),
+(8, '2024-02-15', 'Pending'),
+(9, '2024-02-18','Completed'),
+(10, '2024-02-20', 'Completed'),
+(11, '2024-02-22', 'Completed'),
+(12, '2024-02-25', 'Pending'),
+(13, '2024-02-28', 'Completed');
+
+INSERT INTO order_items (order_id, product_id, quantity, price) VALUES
+(1, 3, 1, 150000),
+(1, 15, 2, 300),
+(2, 1, 1, 180000),
+(3, 9, 1, 7000),
+(4, 5, 1, 25000),
+(5, 2, 1, 120000),
+(6, 7, 1, 4000),
+(7, 11, 1, 12000),
+(8, 15, 3, 300),
+(9, 10, 1, 7000),
+(10, 20, 2, 500),
+(11, 13, 1, 18000),
+(12, 14, 1, 800),
+(13, 2, 1, 120000);
+
+INSERT INTO payments (order_id, payment_date, payment_method, amount) VALUES
+(1, '2024-01-10', 'Card', 150600),
+(2, '2024-01-12', 'Bank Transfer', 180000),
+(3, '2024-01-15', 'COD', 7000),
+(4, '2024-02-01', 'COD', 25000),
+(6, '2024-02-10', 'Card', 4000),
+(7, '2024-02-12', 'Bank Transfer', 12000),
+(9, '2024-02-18', 'COD', 7000),
+(10, '2024-02-20', 'Card', 1000),
+(11, '2024-02-22', 'Bank Transfer', 18000),
+(12, '2024-02-25', 'COD', 800),
+(13, '2024-02-28', 'Card', 120000);
